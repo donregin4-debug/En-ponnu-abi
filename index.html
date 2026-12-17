@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7b4cc">
+<title>For Abirami ❤️</title>
+<style>
+:root{--pink:#ffd9e7;--rose:#ed4d82;--deep:#a91f50;--white:#fffafd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#64233e;background:linear-gradient(135deg,#fff8fb,#ffd1e2);overflow-x:hidden}
+.page{min-height:100svh;display:none;position:relative;padding:56px 20px 38px;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.page.active{display:flex;animation:fade .7s ease}
+.content{width:min(760px,100%);position:relative;z-index:2}
+h1,h2{color:var(--deep);line-height:1.18;margin:0 0 22px;text-shadow:0 3px 0 #fff,0 7px 14px #b53b6b33}
+h1{font-size:clamp(2.3rem,9vw,5rem);font-family:Georgia,serif}
+h2{font-size:clamp(2rem,7vw,3.5rem);font-family:Georgia,serif}
+p{font-size:clamp(1.05rem,3.8vw,1.35rem);line-height:1.8;margin:16px auto;max-width:680px}
+.quote{font-family:Georgia,serif;font-style:italic;color:#a52d5b;font-size:1.2rem;margin:24px auto}
+.bigheart{font-size:clamp(5rem,20vw,9rem);display:block;filter:drop-shadow(0 9px 5px #9f245544);animation:beat 1.2s infinite}
+.btn{border:0;border-radius:999px;padding:14px 28px;margin:10px;background:linear-gradient(135deg,#f45b91,#c92864);color:white;font-size:1.08rem;font-weight:750;box-shadow:0 8px 20px #bd3b6b44;cursor:pointer}
+.btn.secondary{background:#fff;color:#a92355;border:2px solid #f2a3c1}
+.btn:active{transform:scale(.96)}
+.actions{margin-top:26px}
+#noBtn{position:relative}
+.letter{background:#fffafc;border:1px solid #f4b5cd;border-radius:22px;padding:25px 22px;box-shadow:0 15px 40px #a52d5b20;text-align:left}
+.letter p{font-size:1.05rem}
+.timergrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:20px auto;max-width:600px}
+.timebox{background:#fff;border-radius:16px;padding:14px 5px;box-shadow:0 6px 18px #a52d5b18}
+.timebox strong{display:block;font-size:clamp(1.4rem,6vw,2.3rem);color:#c52d66;font-variant-numeric:tabular-nums}
+.timebox span{font-size:.78rem;color:#82435b}
+.timer-title{font-weight:800;color:#9e2452;margin-top:25px}
+.dreams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px auto}
+.dream{background:#fff9fc;border:1px solid #f5c0d4;border-radius:18px;padding:18px 13px;box-shadow:0 8px 22px #a52d5b12}
+.dream b{display:block;color:#a92355;font-size:1.12rem;margin-bottom:7px}
+.dream p{font-size:.96rem;line-height:1.55;margin:5px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px auto}
+.photo{background:#fff;padding:9px 9px 16px;border-radius:14px;box-shadow:0 8px 22px #9e245222;transform:rotate(-1deg)}
+.photo:nth-child(even){transform:rotate(1deg)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block;background:#ffe8f0}
+.photo small{display:block;margin-top:9px;color:#a52d5b;font-family:Georgia,serif}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.float{position:absolute;bottom:-40px;opacity:.55;animation:rise linear infinite}
+.music{position:fixed;right:12px;top:12px;z-index:10;background:#fff9;border:1px solid #efb1c9;border-radius:999px;padding:9px 13px;color:#9d2451}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@media(max-width:420px){.page{padding:55px 15px 28px}.dreams{grid-template-columns:1fr 1fr}.timergrid{gap:6px}.timebox{padding:11px 2px}.gallery{gap:9px}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<button class="music" id="musicBtn" type="button" aria-label="Toggle music">♫ Music: Off</button>
+
+<section class="page active" id="page1">
+ <div class="content">
+  <span class="bigheart">❤️</span>
+  <h2>One Question, One Heart,<br>One Forever...</h2>
+  <h1>ABIRAMI</h1>
+  <p>From the moment you came into my life, everything became more beautiful. I don't know what tomorrow holds, but I know I want you in every tomorrow of mine.</p>
+  <div class="quote">“You are the reason my heart learned how to smile.”</div>
+  <h2 style="font-size:clamp(1.8rem,7vw,3rem)">Will You Be Mine Forever, Abi?</h2>
+  <div class="actions">
+   <button class="btn" onclick="sayYes()">YES ❤️</button>
+   <button class="btn secondary" id="noBtn">NO 🙈</button>
+  </div>
+  <p id="yesMessage" aria-live="polite"></p>
+ </div>
+</section>
+
+<section class="page" id="page2">
+ <div class="content">
+  <h2>A Letter Written From My Heart 💌</h2>
+  <div class="letter">
+   <p><b>My Dearest Abirami,</b></p>
+   <p>I don't know how to explain how much you mean to me. Even though our love story started online, my feelings for you are real, deep and special.</p>
+   <p>I may not be physically beside you every moment, but my heart is always with you. You are someone I dream about, someone I care for, and someone I want to support and see happy every single day.</p>
+   <p>I want to be the reason behind your smile. I want to listen to your stories, understand your silent moments, celebrate your achievements and stand beside you during difficult days.</p>
+   <p>I don't promise that every day will be perfect. But I promise to communicate, understand, respect and keep choosing you. I want to grow with you, build our dreams together and create memories we will talk about when we are old.</p>
+   <p>Abi, you are my favourite chapter, and I hope our story keeps becoming more beautiful.</p>
+   <p><b>I LOVE YOU MORE THAN WORDS CAN EXPLAIN. ❤️</b></p>
+   <p style="text-align:right">Forever yours,<br>Your Love ❤️</p>
+  </div>
+  <div class="quote">“Wherever life takes us, my heart will always find its way to you.”</div>
+  <button class="btn" onclick="showPage(3)">❤️ Open our timeline</button>
+ </div>
+</section>
+
+<section class="page" id="page3">
+ <div class="content">
+  <h2>Our Story, Our Waiting, Our Forever ⏳</h2>
+  <div class="timer-title">TIME SINCE 8 DECEMBER 2026 ❤️</div>
+  <div class="timergrid" id="elapsed">
+   <div class="timebox"><strong>0</strong><span>Days</span></div><div class="timebox"><strong>0</strong><span>Hours</span></div><div class="timebox"><strong>0</strong><span>Minutes</span></div><div class="timebox"><strong>0</strong><span>Seconds</span></div>
+  </div>
+  <p>Every moment in our story is precious. Here's to all the memories we've made and all the ones still waiting for us.</p>
+  <div class="timer-title">FIVE-YEAR COUNTDOWN — UNTIL 8 DECEMBER 2031 💗</div>
+  <div class="timergrid" id="countdown">
+   <div class="timebox"><strong>0</strong><span>Days</span></div><div class="timebox"><strong>0</strong><span>Hours</span></div><div class="timebox"><strong>0</strong><span>Minutes</span></div><div class="timebox"><strong>0</strong><span>Seconds</span></div>
+  </div>
+  <p>Five years might feel like a long journey, but I want us to grow, understand each other and build a beautiful future together. Every second is a chance to become better and make our dreams stronger.</p>
+  <div class="quote">“Good things are worth patience; a beautiful future is worth building together.”</div>
+  <button class="btn" onclick="showPage(4)">❤️ Our future</button>
+ </div>
+</section>
+
+<section class="page" id="page4">
+ <div class="content">
+  <h2>Dreams I Want to Live With You 🌍</h2>
+  <div class="dreams">
+   <div class="dream"><b>❤️ LOVE</b><p>Keep falling in love with each other, in little ways, every day.</p></div>
+   <div class="dream"><b>💍 MARRIAGE</b><p>One day, celebrate our commitment and begin a new chapter together.</p></div>
+   <div class="dream"><b>🌍 WORLD TRIP</b><p>Explore new places, taste new food and collect memories around the world.</p></div>
+   <div class="dream"><b>🏢 OUR BUSINESS</b><p>Build something meaningful together and celebrate each other's success.</p></div>
+   <div class="dream"><b>👨‍👩‍👧‍👦 FAMILY</b><p>Raise a loving family, full of kindness, laughter and support.</p></div>
+   <div class="dream"><b>👵👴 OLD-AGE LOVE</b><p>Even as grandparents, hold hands, laugh together and keep choosing each other.</p></div>
+  </div>
+  <h2 style="font-size:2rem">My Biggest Dream</h2>
+  <p>Not just to marry you, Abi. I want to grow with you, travel with you, build our dreams and sit beside you when our hair turns grey. I want to look into your eyes and say: <b>“I would choose you again.”</b></p>
+  <div class="quote">“The best part of my future is the possibility of sharing it with you.”</div>
+  <button class="btn" onclick="showPage(5)">❤️ Our memories</button>
+ </div>
+</section>
+
+<section class="page" id="page5">
+ <div class="content">
+  <h2>Two Hearts, One Beautiful Story 📸</h2>
+  <p>Four little windows into memories we can treasure.</p>
+  <div class="gallery">
+   <div class="photo"><img src="images/photo1.jpg" alt="Our photo 1"><small>My favourite smile ❤️</small></div>
+   <div class="photo"><img src="images/photo2.jpg" alt="Our photo 2"><small>A memory to keep 💗</small></div>
+   <div class="photo"><img src="images/photo3.jpg" alt="Our photo 3"><small>Us, in our own story 🌷</small></div>
+   <div class="photo"><img src="images/photo4.jpg" alt="Our photo 4"><small>More memories to come ♾️</small></div>
+  </div>
+  <span class="bigheart">❤️</span>
+  <h2>MY DEAREST ABIRAMI</h2>
+  <p>Out of billions of people in this world, my heart found you. I don't know what life has planned for us, but I hope every beautiful chapter has you in it.</p>
+  <p>Thank you for being someone so special to me. Five years, fifty years or a lifetime — I hope we keep choosing kindness, respect and each other.</p>
+  <h1 style="font-size:clamp(2rem,8vw,3.8rem)">YOU + ME = FOREVER ♾️</h1>
+  <p class="quote">With endless love,<br>Your Forever Person ❤️</p>
+  <button class="btn secondary" onclick="showPage(1)">↻ Start again</button>
+ </div>
+</section>
+
+<script>
+let currentPage=1;
+function showPage(n){
+ document.getElementById('page'+currentPage).classList.remove('active');
+ currentPage=n;
+ document.getElementById('page'+n).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function sayYes(){
+ document.getElementById('yesMessage').innerHTML='YAY! ❤️ You just made this moment special. I LOVE YOU SO MUCH, ABIRAMI! 💗';
+ for(let i=0;i<24;i++)makeHeart(true);
+ setTimeout(()=>showPage(2),2300);
+}
+const noBtn=document.getElementById('noBtn');
+function moveNo(){
+ const x=Math.random()*150-75, y=Math.random()*100-50;
+ noBtn.style.transform=`translate(${x}px,${y}px)`;
+}
+noBtn.addEventListener('pointerenter',moveNo);
+noBtn.addEventListener('touchstart',e=>{e.preventDefault();moveNo()},{passive:false});
+noBtn.addEventListener('click',e=>{e.preventDefault();moveNo()});
+
+function makeHeart(burst=false){
+ const el=document.createElement('span');el.className='float';el.textContent=['💗','💕','❤️','💖'][Math.floor(Math.random()*4)];
+ el.style.left=Math.random()*100+'%';el.style.fontSize=(14+Math.random()*20)+'px';
+ el.style.animationDuration=(burst?2+Math.random()*2:7+Math.random()*9)+'s';
+ document.getElementById('hearts').appendChild(el);
+ setTimeout(()=>el.remove(),12000);
+}
+setInterval(()=>makeHeart(),900);
+
+const start=new Date(2026,11,8,0,0,0).getTime(); // 8 Dec 2026, local time
+const end=new Date(2031,11,8,0,0,0).getTime();
+function parts(ms){
+ ms=Math.max(0,ms);
+ const days=Math.floor(ms/86400000);ms%=86400000;
+ const hours=Math.floor(ms/3600000);ms%=3600000;
+ const mins=Math.floor(ms/60000);const secs=Math.floor((ms%60000)/1000);
+ return [days,hours,mins,secs];
+}
+function renderTimer(id,values){
+ document.getElementById(id).innerHTML=values.map((v,i)=>`<div class="timebox"><strong>${String(v).padStart(2,'0')}</strong><span>${['Days','Hours','Minutes','Seconds'][i]}</span></div>`).join('');
+}
+function updateTimers(){
+ const now=Date.now();
+ renderTimer('elapsed',parts(now-start));
+ renderTimer('countdown',parts(end-now));
+}
+updateTimers();setInterval(updateTimers,1000);
+
+// Optional music: place a royalty-free audio file named music.mp3 beside index.html.
+let audio;
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+ const btn=document.getElementById('musicBtn');
+ if(!audio){audio=new Audio('music.mp3');audio.loop=true;}
+ try{
+  if(audio.paused){await audio.play();btn.textContent='♫ Music: On';}
+  else{audio.pause();btn.textContent='♫ Music: Off';}
+ }catch(e){btn.textContent='Add music.mp3';}
+});
+</script>
+</body>
+</html>
